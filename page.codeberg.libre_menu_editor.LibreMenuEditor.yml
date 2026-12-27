@@ -1,6 +1,6 @@
 app-id: page.codeberg.libre_menu_editor.LibreMenuEditor
 runtime: org.gnome.Platform
-runtime-version: "50"
+runtime-version: "51"
 sdk: org.gnome.Sdk
 command: libre-menu-editor
 finish-args:
@@ -50,5 +50,5 @@ modules:
       - make flatpak
     sources:
       - type: git
-        tag: v1.10.5
+        tag: v1.11.0
         url: https://codeberg.org/libre-menu-editor/libre-menu-editor
